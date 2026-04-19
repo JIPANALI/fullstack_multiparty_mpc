@@ -1,0 +1,7 @@
+{
+  "extend":"@repo/typescript-config/base.json",
+  "compilerOptions": {
+    "outDir": "./dist"
+  },
+  "exclude": ["node_module","dist"]
+}

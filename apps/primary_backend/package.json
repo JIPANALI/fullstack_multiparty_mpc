@@ -1,0 +1,33 @@
+{
+  "name": "primary_backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@paralleldrive/cuid2": "^3.3.0",
+    "@repo/primary_db": "*",
+    "@solana/web3.js": "^1.98.4",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "axios": "^1.15.0",
+    "better-auth": "^1.6.5",
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.3",
+    "express": "^5.2.1",
+    "solana-mpc-tss-lib": "*",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "*"
+  }
+}

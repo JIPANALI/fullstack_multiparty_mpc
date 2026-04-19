@@ -1,0 +1,26 @@
+{
+  "name": "@repo/mpc1_db",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+    "devDependencies": {
+    "@repo/typescript-config": "*",
+    "prisma": "^7.7.0"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.7.0",
+    "@prisma/client": "^7.7.0",
+    "dotenv": "^16.0.3",
+    "pg": "^8.20.0"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  }
+}
